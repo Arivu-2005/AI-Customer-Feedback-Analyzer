@@ -1,4 +1,4 @@
-# Customer Feedback Analyzer
+# AI Customer Feedback Analyzer
 
 I built this small project to learn how sentiment analysis works. You give it a customer review, and it tells you whether the tone is positive or negative, along with how confident it is. You can also upload a whole CSV of reviews and get everything analyzed at once.
 
